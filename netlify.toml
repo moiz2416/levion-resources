@@ -1,0 +1,3 @@
+[build]
+  publish = "."
+  command = "if [ \"$LEVION_FORMS\" = enabled ]; then sed -i 's/const direct=false/const direct=true/' assets/site.js; fi"
